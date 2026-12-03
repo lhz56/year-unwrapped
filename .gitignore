@@ -1,0 +1,7 @@
+# Your year: private repo names and commit messages. Never commit these.
+data.json
+wrapped.html
+calendar.json
+demo/
+node_modules/
+.DS_Store

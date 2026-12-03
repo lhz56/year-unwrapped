@@ -1,0 +1,12 @@
+{
+  "name": "year-unwrapped",
+  "version": "1.0.0",
+  "description": "Your GitHub year as a story, including private work. Runs locally with your gh login.",
+  "type": "module",
+  "license": "MIT",
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "start": "node fetch.mjs && node build.mjs --open",
+    "demo": "node demo.mjs && node build.mjs --data demo/data.json --out demo/wrapped.html --open"
+  }
+}
